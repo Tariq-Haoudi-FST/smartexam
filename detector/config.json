@@ -1,0 +1,14 @@
+{
+  "model": "yolov8n.pt",
+  "source": 0,
+  "api_url": "http://localhost/smartexam/php_api/upload_clip.php",
+  "api_token": "SmartExam_2026_MySecret_987654321_XYZ",
+  "confidence": 0.45,
+  "imgsz": 640,
+  "pre_seconds": 10,
+  "post_seconds": 10,
+  "cooldown_seconds": 10,
+  "output_dir": "clips",
+  "show_window": true,
+  "device": "auto"
+}
